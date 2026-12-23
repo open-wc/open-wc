@@ -2,7 +2,7 @@ import { isCustomElement } from './isCustomElement.js';
 import { isInteractiveElement } from './isInteractiveElement.js';
 
 /**
- * @param {import("parse5-htmlparser2-tree-adapter").Element} element
+ * @param {import('domhandler').Element} element
  * @return {boolean}
  */
 function isNonInteractiveElement(element, options) {

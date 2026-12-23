@@ -42,7 +42,7 @@ const AltTextRule = {
 
     /**
      * Is the element an `<img>` with no `alt` attribute?
-     * @param {import('parse5-htmlparser2-tree-adapter').Element} element
+     * @param {import('domhandler').Element} element
      * @return {boolean}
      */
     function isUnlabeledAOMImg(element) {
@@ -56,7 +56,7 @@ const AltTextRule = {
 
     /**
      * Is the element an `<input type="image">` with no `alt` attribute?
-     * @param {import('parse5-htmlparser2-tree-adapter').Element} element
+     * @param {import('domhandler').Element} element
      * @return {boolean}
      */
     function isUnlabeledInputImg(element) {
@@ -71,7 +71,7 @@ const AltTextRule = {
 
     /**
      * Does the element an `img` role with no label?
-     * @param {import('parse5-htmlparser2-tree-adapter').Element} element
+     * @param {import('domhandler').Element} element
      * @return {boolean}
      */
     function isUnlabeledImgRole(element) {

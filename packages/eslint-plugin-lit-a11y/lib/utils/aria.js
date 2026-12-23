@@ -41,7 +41,7 @@ function isInvalidAriaAttribute(attr) {
 
 /**
  * Is the element excluded from the AOM by means of the `aria-hidden` attribute?
- * @param {import('parse5-htmlparser2-tree-adapter').Element} element
+ * @param {import('domhandler').Element} element
  * @return {boolean}
  */
 function isAriaHidden(element) {
@@ -55,7 +55,7 @@ function isAriaHidden(element) {
 
 /**
  * Gets the ARIA attribute names in use on the element
- * @param {import("parse5-htmlparser2-tree-adapter").Element} element
+ * @param {import('domhandler').Element} element
  */
 function getElementAriaAttributes(element) {
   return Object.keys(element.attribs)

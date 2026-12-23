@@ -60,7 +60,7 @@ const ClickEventsHaveKeyEventsRule = {
 
   create(context) {
     /**
-     * @param {import("parse5-htmlparser2-tree-adapter").Element} element
+     * @param {import('domhandler').Element} element
      * @return {boolean}
      */
     function hasClickListener(element) {
@@ -68,7 +68,7 @@ const ClickEventsHaveKeyEventsRule = {
     }
 
     /**
-     * @param {import("parse5-htmlparser2-tree-adapter").Element} element
+     * @param {import('domhandler').Element} element
      * @return {boolean}
      */
     function hasKeyboardListener(element) {
