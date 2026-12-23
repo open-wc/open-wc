@@ -1,8 +1,8 @@
 import { isHiddenFromScreenReader } from './isHiddenFromScreenReader.js';
 
 /**
- * @param {import('parse5-htmlparser2-tree-adapter').Node} node
- * @return {node is import("parse5-htmlparser2-tree-adapter").Element}
+ * @param {import('domhandler').Node} node
+ * @return {node is import('domhandler').Element}
  */
 function isElement(node) {
   // NB: this isn't accurate, but suffices for use in `hasAccessibleChildren`.
@@ -10,7 +10,7 @@ function isElement(node) {
 }
 
 /**
- * @param {import('parse5-htmlparser2-tree-adapter').Node} node
+ * @param {import('domhandler').Node} node
  * @return {boolean}
  */
 function isAccessibleChild(node) {
@@ -18,7 +18,7 @@ function isAccessibleChild(node) {
 }
 
 /**
- * @param {import('parse5-htmlparser2-tree-adapter').Element} element
+ * @param {import('domhandler').Element} element
  */
 function hasAccessibleChildren(element) {
   return element.children.some(isAccessibleChild);

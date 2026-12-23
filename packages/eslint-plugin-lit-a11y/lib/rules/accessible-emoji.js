@@ -37,7 +37,7 @@ const AccessibleEmojiRule = {
 
   create(context) {
     /**
-     * @param {import('parse5-htmlparser2-tree-adapter').Element} element
+     * @param {import('domhandler').Element} element
      * @return {boolean}
      */
     function hasEmojiTextContent(element) {

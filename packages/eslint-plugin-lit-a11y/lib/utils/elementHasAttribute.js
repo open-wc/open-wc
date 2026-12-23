@@ -1,6 +1,6 @@
 /**
  * Does the element have the attribute?
- * @param {import("parse5-htmlparser2-tree-adapter").Element} element
+ * @param {import('domhandler').Element} element
  * @param {string} attr
  */
 function elementHasAttribute(element, attr) {
@@ -9,7 +9,7 @@ function elementHasAttribute(element, attr) {
 
 /**
  * Does the element have the attribute?
- * @param {import("parse5-htmlparser2-tree-adapter").Element} element
+ * @param {import('domhandler').Element} element
  * @param {string[]} attrs
  */
 function elementHasSomeAttribute(element, attrs) {

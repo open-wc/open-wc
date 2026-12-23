@@ -112,7 +112,7 @@ function checkIsInteractiveElement(tagName, attributes) {
  * interactive on the DOM or not. Usually used when an element
  * has a dynamic handler on it and we need to discern whether or not
  * it's intention is to be interacted with on the DOM.
- * @param {import('parse5-htmlparser2-tree-adapter').Element} element
+ * @param {import('domhandler').Element} element
  */
 const isInteractiveElement = element => {
   if (!domKeys.includes(element.name)) {

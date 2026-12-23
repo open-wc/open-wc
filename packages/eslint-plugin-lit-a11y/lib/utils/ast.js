@@ -1,11 +1,11 @@
-import TreeAdapter from 'parse5-htmlparser2-tree-adapter';
+import { isText } from 'domhandler';
 
 /**
- * @param {TreeAdapter.Node} node
- * @return {node is TreeAdapter.TextNode}
+ * @param {import('domhandler').Node} node
+ * @return {node is import('domhandler').Text}
  */
 function isTextNode(node) {
-  return TreeAdapter.isTextNode(node);
+  return isText(node);
 }
 
 export { isTextNode };

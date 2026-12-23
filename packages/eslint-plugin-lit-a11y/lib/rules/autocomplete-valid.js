@@ -31,7 +31,7 @@ const AutocompleteValidRule = {
 
   create(context) {
     /**
-     * @param {import('parse5-htmlparser2-tree-adapter').Element} element
+     * @param {import('domhandler').Element} element
      */
     function isInputElementWithAutoComplete(element) {
       return (

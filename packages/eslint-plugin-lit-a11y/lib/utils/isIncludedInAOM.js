@@ -3,7 +3,7 @@ import { isHiddenFromScreenReader } from './isHiddenFromScreenReader.js';
 import { isPresentationRole } from './isPresentationRole.js';
 
 /**
- * @param {import("parse5-htmlparser2-tree-adapter").Element} element
+ * @param {import('domhandler').Element} element
  * @return {boolean}
  */
 function isIncludedInAOM(element) {

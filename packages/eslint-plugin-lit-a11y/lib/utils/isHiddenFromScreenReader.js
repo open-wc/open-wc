@@ -1,6 +1,6 @@
 /**
  * Is the element hidden from the screen-reader?
- * @param {import("parse5-htmlparser2-tree-adapter").Element} element
+ * @param {import('domhandler').Element} element
  * @return {boolean}
  */
 function isHiddenFromScreenReader(element) {
